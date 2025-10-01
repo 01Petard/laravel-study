@@ -1,0 +1,69 @@
+# Laravel & PHP
+/vendor
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+/storage/debugbar
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/bootstrap/cache/*.php
+.env
+.env.*
+!.env.example
+.phpunit.result.cache
+
+# Logs & Backups
+*.log
+*.bak
+*.backup
+*.tmp
+
+# OS files (macOS)
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE & Editor
+/.idea
+/.vscode
+*.sublime-project
+*.sublime-workspace
+
+# Dependency & Package Manager
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Docker
+docker-compose.override.yml
+docker-compose.local.yml
+.docker/
+
+# Laravel Homestead / Valet
+Homestead.json
+Homestead.yaml
+.valet
+
+# Build outputs
+/public/build
+/public/mix-manifest.json
+
+# Composer
+composer.lock
+/composer.phar
+
+# PHPUnit cache
+.phpunit.cache
+
+# Other temp
+/.php-cs-fixer.cache
+/.cache
